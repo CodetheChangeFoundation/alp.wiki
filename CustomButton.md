@@ -7,13 +7,9 @@ The CustomButton component is a React component wrapped around a [Material-UI Bu
 
 * **color** 'primary' | 'secondary'
 
-The colors are set in theme.js 
+primary: teal #00A19B
 
-// To-do: insert images and change the color description when the project design is finalized
-
-primary: teal 
-
-secondary: red
+secondary: dark red, burgundy color #7B303E
 
 * **onClick** : function to be asynchronously executed when the button is clicked
 
