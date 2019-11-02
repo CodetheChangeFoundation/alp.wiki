@@ -18,3 +18,18 @@ Usage:
         </div>
       );
     }
+
+Or:
+
+    import Head from './components/header/header.jsx;
+    import constants from './constants.jsx;
+
+    function YourComponent(){
+      return(
+        <div>
+          <Head page={constants.HEADER.SUB_HEADER.location}/>
+        </div>
+      );
+    }
+
+
