@@ -6,10 +6,10 @@ These values are pre-defined and their corresponding values are stored in /src/c
              page), leave props.page unassigned.
 Usage:
 
-    import Head from './components/header/header.jsx
-    import constants from './constants.jsx
+    import Head from './components/header/header.jsx;
+    import constants from './constants.jsx;
 
-    const subText = constants.headerConstants.subText
+    const subText = constants.HEADER.SUB_HEADER;
 
     function YourComponent(){
       return(
